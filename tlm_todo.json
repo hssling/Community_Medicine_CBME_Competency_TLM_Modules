@@ -1,0 +1,69 @@
+{
+  "task": "Comprehensive TLM Modules for Community Medicine CBME Competencies",
+  "total_competencies": 109,
+  "completed_structure": 109,
+  "completed_real_content": 89,
+  "progress_update": "2025-11-21: 89/107 competencies have enriched TOML blueprints; conversions continue with CM16.3 onwards.",
+  "remaining_competencies": [
+    "CM1.1",
+    "CM1.10",
+    "CM1.2",
+    "CM1.3",
+    "CM1.4",
+    "CM1.5",
+    "CM1.8",
+    "CM1.9",
+    "CM16.3",
+    "CM16.4",
+    "CM17.1",
+    "CM17.2",
+    "CM17.3",
+    "CM17.4",
+    "CM17.5",
+    "CM18.1",
+    "CM18.2",
+    "CM7.7"
+  ],
+  "notes": [
+    "Legacy TOMLs still contain Windows-1252 characters (smart quotes); schedule ASCII normalisation in the next editing pass."
+  ],
+  "author": "Dr Siddalingaiah H S",
+  "competencies": [
+    {
+      "code": "CM1.1",
+      "statement": "Define and describe the concept of Public Health",
+      "status": "real_content_added"
+    },
+    {
+      "code": "CM1.2",
+      "statement": "Define health; describe the concept of holistic health including concept of spiritual health and the relativeness & determinants of health",
+      "status": "real_content_added"
+    },
+    {
+      "code": "CM1.3",
+      "statement": "Describe the characteristics of agent, host and environmental factors in health and disease and the multi factorial etiology of disease",
+      "status": "real_content_added"
+    },
+    {
+      "code": "CM1.4",
+      "statement": "Describe and discuss the natural history of disease",
+      "status": "real_content_added"
+    },
+    {
+      "code": "CM1.5",
+      "statement": "Describe the application of interventions at various levels of prevention",
+      "status": "real_content_added"
+    }
+  ],
+  "next_steps": [
+    "Run `python pipelines/full_automation.py` to auto-generate blueprints (JSON under content_blueprints/generated) and refresh every competency folder. Re-run whenever cleaned_competencies.xlsx or theme_library is updated.",
+    "For competencies requiring bespoke narrative, add/override TOML files inside content_blueprints/ (automation will preferentially use curated TOML).",
+    "After each automation pass, manually spot-check priority competencies to enrich references, data tables and multimedia instructions beyond the theme defaults.",
+    "Use insights from Park's Textbook, Oxford Handbook, WHO documents, PubMed abstracts, and GOI program manuals (NLEM, NVBDCP, NHM SBCC, NFHS-5) to further customize high-stakes chapters.",
+    "Ensure Indian context in visuals/dashboards by plugging verified numbers from NMH, NFHS, NVBDCP, livedata.nic.in or hscp.nic.in; note data sources inside blueprint references.",
+    "Add field-tested case studies (Kerala malaria control, UP malnutrition, Aspirational District dashboards, etc.) to the blueprint files for authenticity.",
+    "Enhance quizzes (MCQs, True/False, short answers) and video scripts with competency-specific cues before final publish.",
+    "Final verification: Run ASCII/structure checks, confirm CBME alignment, update tlm_todo status counts, and prep deliverables for faculty review.",
+    "Next working session: prioritise pending CM1.x conversions and plan a batch ASCII sanitisation sweep for all TOMLs."
+  ]
+}
