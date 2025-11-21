@@ -1,0 +1,4224 @@
+{
+  "generated_from": "build_competency_index",
+  "count": 111,
+  "competencies": [
+    {
+      "code": "CM101",
+      "title": "Describe the current status of Reproductive, maternal, newborn and Child Health",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM101/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM101/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM101/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM101/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM101/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM101/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM102",
+      "title": "Enumerate and describe the methods of screening high risk groups and common health problems",
+      "summary": "Content will be updated soon.",
+      "theme": "epidemiology_surveillance",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM102/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM102/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM102/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM102/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM102/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM102/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM103",
+      "title": "Describe local customs and practices during pregnancy, childbirth, lactation and child feeding practices",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM103/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM103/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM103/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM103/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM103/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM103/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM104",
+      "title": "Describe the reproductive, maternal, newborn & child health (RMNCH); child survival and safe motherhood interventions",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM104/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM104/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM104/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM104/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM104/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM104/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM105",
+      "title": "Describe Universal Immunization Program; Integrated Management of Neonatal and Childhood Illness (IMNCI) and other existing Programs",
+      "summary": "Content will be updated soon.",
+      "theme": "health_systems",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM105/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM105/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM105/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM105/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM105/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM105/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM106",
+      "title": "Enumerate and describe various family planning methods, their advantages and shortcomings",
+      "summary": "Content will be updated soon.",
+      "theme": "health_systems",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM106/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM106/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM106/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM106/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM106/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM106/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM107",
+      "title": "Enumerate and describe the basis and principles of the Family Welfare Program including the organization, technical and operational aspects",
+      "summary": "Content will be updated soon.",
+      "theme": "health_systems",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM107/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM107/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM107/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM107/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM107/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM107/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM108",
+      "title": "Describe the physiology, clinical management and principles of adolescent health including ARSH",
+      "summary": "Content will be updated soon.",
+      "theme": "health_systems",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM108/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM108/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM108/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM108/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM108/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM108/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM109",
+      "title": "Describe and discuss gender issues and women empowerment",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM109/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM109/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM109/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM109/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM109/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM109/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM11",
+      "title": "Define and describe the concept of Public Health",
+      "summary": "Content will be updated soon.",
+      "theme": "public_health_foundations",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM11/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM11/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM11/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM11/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM11/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM11/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM110",
+      "title": "Demonstrate the important aspects of the doctor patient relationship in a simulated environment",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM110/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM110/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM110/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM110/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM110/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM110/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM111",
+      "title": "Enumerate and describe the presenting features of patients with occupational illness including agriculture",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM111/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM111/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM111/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM111/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM111/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM111/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM112",
+      "title": "Describe the role, benefits and functioning of the Employees' State Insurance Scheme",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM112/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM112/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM112/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM112/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM112/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM112/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM113",
+      "title": "Enumerate and describe specific occupational health hazards, their risk factors and preventive measures",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM113/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM113/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM113/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM113/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM113/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM113/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM114",
+      "title": "Describe the principles of ergonomics in health preservation",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM114/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM114/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM114/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM114/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM114/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM114/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM115",
+      "title": "Describe occupational disorders of health professionals and their prevention & management",
+      "summary": "Content will be updated soon.",
+      "theme": "health_systems",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM115/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM115/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM115/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM115/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM115/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM115/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM12",
+      "title": "Define health; describe the concept of holistic health including concept of spiritual health and the relativeness & determinants of health",
+      "summary": "Content will be updated soon.",
+      "theme": "public_health_foundations",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM12/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM12/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM12/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM12/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM12/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM12/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM121",
+      "title": "Define and describe the concept of Geriatric services",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM121/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM121/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM121/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM121/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM121/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM121/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM122",
+      "title": "Describe health problems of aged population",
+      "summary": "Content will be updated soon.",
+      "theme": "public_health_foundations",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM122/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM122/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM122/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM122/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM122/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM122/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM123",
+      "title": "Describe the prevention of health problems of aged population",
+      "summary": "Content will be updated soon.",
+      "theme": "public_health_foundations",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM123/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM123/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM123/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM123/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM123/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM123/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM124",
+      "title": "Describe National program for elderly",
+      "summary": "Content will be updated soon.",
+      "theme": "health_systems",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM124/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM124/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM124/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM124/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM124/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM124/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM13",
+      "title": "Describe the characteristics of agent, host and environmental factors in health and disease and the multi factorial etiology of disease",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM13/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM13/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM13/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM13/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM13/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM13/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM131",
+      "title": "Define and describe the concept of Disaster management",
+      "summary": "Content will be updated soon.",
+      "theme": "emergency_disaster",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM131/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM131/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM131/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM131/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM131/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM131/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM132",
+      "title": "Describe disaster management cycle",
+      "summary": "Content will be updated soon.",
+      "theme": "emergency_disaster",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM132/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM132/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM132/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM132/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM132/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM132/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM133",
+      "title": "Describe man made disasters in the world and in India",
+      "summary": "Content will be updated soon.",
+      "theme": "emergency_disaster",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM133/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM133/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM133/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM133/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM133/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM133/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM134",
+      "title": "Describe the details of the National Disaster Management Authority",
+      "summary": "Content will be updated soon.",
+      "theme": "emergency_disaster",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM134/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM134/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM134/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM134/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM134/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM134/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM14",
+      "title": "Describe and discuss the natural history of disease",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM14/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM14/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM14/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM14/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM14/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM14/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM141",
+      "title": "Define and classify hospital waste",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM141/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM141/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM141/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM141/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM141/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM141/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM142",
+      "title": "Describe various methods of treatment of hospital waste",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM142/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM142/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM142/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM142/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM142/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM142/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM143",
+      "title": "Describe laws related to hospital waste management",
+      "summary": "Content will be updated soon.",
+      "theme": "health_systems",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM143/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM143/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM143/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM143/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM143/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM143/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM15",
+      "title": "Describe the application of interventions at various levels of prevention",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM15/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM15/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM15/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM15/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM15/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM15/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM151",
+      "title": "Define and describe the concept of mental Health",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM151/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM151/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM151/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM151/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM151/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM151/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM152",
+      "title": "Describe warning signals of mental health disorder",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM152/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM152/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM152/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM152/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM152/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM152/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM153",
+      "title": "Describe National Mental Health program",
+      "summary": "Content will be updated soon.",
+      "theme": "health_systems",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM153/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM153/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM153/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM153/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM153/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM153/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM16",
+      "title": "Describe and discuss the concepts, the principles of Health promotion and Education, IEC and Behavioral change communication (BCC)",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM16/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM16/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM16/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM16/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM16/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM16/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM161",
+      "title": "Define and describe the concept of Health planning",
+      "summary": "Content will be updated soon.",
+      "theme": "health_systems",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM161/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM161/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM161/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM161/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM161/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM161/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM162",
+      "title": "Describe planning cycle",
+      "summary": "Content will be updated soon.",
+      "theme": "health_systems",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM162/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM162/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM162/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM162/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM162/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM162/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM163",
+      "title": "Describe Health management techniques",
+      "summary": "Content will be updated soon.",
+      "theme": "health_systems",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM163/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM163/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM163/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM163/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM163/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM163/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM164",
+      "title": "Describe health planning in India and National policies related to health and health planning",
+      "summary": "Content will be updated soon.",
+      "theme": "health_systems",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM164/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM164/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM164/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM164/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM164/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM164/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM17",
+      "title": "Enumerate and describe health indicators",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM17/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM17/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM17/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM17/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM17/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM17/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM171",
+      "title": "Define and describe the concept of health care to community",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM171/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM171/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM171/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM171/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM171/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM171/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM172",
+      "title": "Describe community diagnosis",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM172/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM172/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM172/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM172/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM172/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM172/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM173",
+      "title": "Describe primary health care, its components and principles",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM173/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM173/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM173/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM173/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM173/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM173/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM174",
+      "title": "Describe National policies related to health and health planning and millennium development goals",
+      "summary": "Content will be updated soon.",
+      "theme": "health_systems",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM174/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM174/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM174/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM174/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM174/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM174/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM175",
+      "title": "Describe health care delivery in India",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM175/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM175/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM175/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM175/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM175/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM175/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM18",
+      "title": "Describe the Demographic profile of India and discuss its impact on health",
+      "summary": "Content will be updated soon.",
+      "theme": "public_health_foundations",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM18/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM18/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM18/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM18/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM18/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM18/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM181",
+      "title": "Define and describe the concept of International health",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM181/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM181/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM181/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM181/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM181/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM181/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM182",
+      "title": "Describe roles of various international health agencies",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM182/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM182/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM182/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM182/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM182/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM182/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM19",
+      "title": "Demonstrate the role of effective Communication skills in health in a simulated environment",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM19/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM19/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM19/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM19/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM19/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM19/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM19.1",
+      "title": "Define and describe the concept of Essential Medicine List (EML)",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM19.1/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM19.1/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM19.1/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM19.1/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM19.1/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM19.1/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM191",
+      "title": "Define and describe the concept of Essential Medicine List (EML)",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM191/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM191/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM191/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM191/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM191/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM191/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM192",
+      "title": "Describe roles of essential medicine in primary health care",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM192/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM192/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM192/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM192/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM192/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM192/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM193",
+      "title": "Describe counterfeit medicine and its prevention",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM193/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM193/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM193/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM193/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM193/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM193/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM194",
+      "title": "Demonstrate understanding of mechanism of identifying and calculation of requirements of various medicines and essential medicine at primary health care",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM194/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM194/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM194/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM194/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM194/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM194/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM201",
+      "title": "List important public health events of last five years",
+      "summary": "Content will be updated soon.",
+      "theme": "public_health_foundations",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM201/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM201/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM201/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM201/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM201/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM201/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM202",
+      "title": "Describe various issues during outbreaks and their prevention",
+      "summary": "Content will be updated soon.",
+      "theme": "emergency_disaster",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM202/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM202/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM202/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM202/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM202/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM202/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM21",
+      "title": "Describe the steps and perform clinico socio-cultural and demographic assessment of the individual, family and community",
+      "summary": "Content will be updated soon.",
+      "theme": "public_health_foundations",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM21/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM21/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM21/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM21/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM21/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM21/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM22",
+      "title": "Describe the socio-cultural factors, family (types), its role in health and disease & demonstrate in a simulated environment the correct assessment of socio-economic status",
+      "summary": "Content will be updated soon.",
+      "theme": "public_health_foundations",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM22/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM22/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM22/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM22/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM22/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM22/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM23",
+      "title": "Describe and demonstrate in a simulated environment the assessment of barriers to good health and health seeking behavior",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM23/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM23/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM23/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM23/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM23/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM23/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM24",
+      "title": "Describe social psychology, community behaviour and community relationship and their impact on health and disease",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM24/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM24/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM24/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM24/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM24/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM24/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM25",
+      "title": "Describe poverty and social security measures and its relationship to health and disease",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM25/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM25/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM25/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM25/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM25/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM25/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM3.8",
+      "title": "Describe the mode of action & application cycle of commonly used insecticides and rodenticides",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM3.8/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM3.8/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM3.8/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM3.8/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM3.8/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM3.8/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM31",
+      "title": "Describe the health hazards of air, water, noise, radiation and pollution",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM31/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM31/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM31/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM31/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM31/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM31/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM32",
+      "title": "Describe concepts of safe and wholesome water, sanitary sources of water, water purification processes, water quality standards, concepts of water conservation and rainwater harvesting",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM32/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM32/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM32/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM32/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM32/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM32/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM33",
+      "title": "Describe the aetiology and basis of water borne diseases/ jaundice/hepatitis/ diarrheal diseases",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM33/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM33/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM33/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM33/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM33/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM33/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM34",
+      "title": "Describe the concept of solid waste, human excreta and sewage disposal",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM34/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM34/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM34/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM34/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM34/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM34/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM35",
+      "title": "Describe the standards of housing and the effect of housing on health",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM35/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM35/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM35/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM35/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM35/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM35/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM36",
+      "title": "Describe the role of vectors in the causation of diseases. Also discuss National Vector Borne Disease Control Program",
+      "summary": "Content will be updated soon.",
+      "theme": "epidemiology_surveillance",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM36/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM36/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM36/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM36/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM36/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM36/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM37",
+      "title": "Identify and describe the identifying features and life cycles of vectors of Public Health importance and their control measures",
+      "summary": "Content will be updated soon.",
+      "theme": "epidemiology_surveillance",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM37/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM37/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM37/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM37/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM37/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM37/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM38",
+      "title": "Describe the mode of action & application cycle of commonly used insecticides and rodenticides",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM38/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM38/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM38/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM38/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM38/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM38/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM41",
+      "title": "Describe various methods of health education with their advantages and limitations",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM41/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM41/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM41/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM41/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM41/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM41/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM42",
+      "title": "Describe the methods of organizing health promotion and education and counselling activities at individual family and community settings",
+      "summary": "Content will be updated soon.",
+      "theme": "public_health_foundations",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM42/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM42/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM42/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM42/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM42/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM42/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM43",
+      "title": "Demonstrate and describe the steps in evaluation of health promotion and education programs",
+      "summary": "Content will be updated soon.",
+      "theme": "health_systems",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM43/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM43/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM43/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM43/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM43/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM43/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM51",
+      "title": "Describe the common sources of various nutrients and special dietary requirements for individuals and families",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM51/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM51/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM51/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM51/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM51/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM51/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM511",
+      "title": "Plan a diet for an adult which meets the protein (macro nutrient) requirements as per latest RDA-NIN guidelines for vegetarian/ovo-vegetarian/non-vegetarian",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM511/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM511/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM511/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM511/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM511/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM511/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM512",
+      "title": "Demonstrate different types of breastfeeding holds, latching, manual expression of breast milk using a baby model and breast model",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM512/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM512/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM512/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM512/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM512/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM512/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM52",
+      "title": "Describe and demonstrate the correct method of measurement, recording and plotting of growth chart and interpretation",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM52/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM52/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM52/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM52/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM52/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM52/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM53",
+      "title": "Define and describe common nutrition related health problems of public health importance",
+      "summary": "Content will be updated soon.",
+      "theme": "public_health_foundations",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM53/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM53/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM53/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM53/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM53/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM53/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM54",
+      "title": "Plan and recommend a suitable diet for the individual and family as per need",
+      "summary": "Content will be updated soon.",
+      "theme": "public_health_foundations",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM54/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM54/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM54/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM54/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM54/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM54/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM55",
+      "title": "Describe the methods of nutritional surveillance at the community and national level",
+      "summary": "Content will be updated soon.",
+      "theme": "epidemiology_surveillance",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM55/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM55/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM55/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM55/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM55/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM55/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM56",
+      "title": "Enumerate and discuss the National Nutrition Policy, important national nutritional programs including the Integrated Child Development Services Scheme (ICDS) etc",
+      "summary": "Content will be updated soon.",
+      "theme": "health_systems",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM56/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM56/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM56/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM56/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM56/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM56/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM57",
+      "title": "Describe food hygiene",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM57/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM57/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM57/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM57/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM57/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM57/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM58",
+      "title": "Describe and discuss the importance and methods of food fortification and effects of additives and adulteration",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM58/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM58/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM58/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM58/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM58/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM58/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM59",
+      "title": "Perform nutritional assessment of individual, family and community using appropriate method and plan a diet for health promotion based on the assessment",
+      "summary": "Content will be updated soon.",
+      "theme": "public_health_foundations",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM59/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM59/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM59/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM59/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM59/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM59/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM61",
+      "title": "Formulate a research question for a study",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM61/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM61/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM61/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM61/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM61/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM61/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM62",
+      "title": "Describe and discuss the principles and demonstrate the methods of collection, classification, analysis, interpretation and presentation of statistical data",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM62/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM62/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM62/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM62/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM62/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM62/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM63",
+      "title": "Describe, discuss and demonstrate the application of elementary statistical methods including test of significance in various study designs",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM63/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM63/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM63/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM63/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM63/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM63/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM64",
+      "title": "Enumerate, discuss and demonstrate common sampling techniques, simple statistical methods, frequency distribution, measures of central tendency and dispersion",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM64/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM64/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM64/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM64/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM64/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM64/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM71",
+      "title": "Define Epidemiology and describe and enumerate the principles, concepts and uses",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM71/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM71/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM71/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM71/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM71/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM71/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM72",
+      "title": "Enumerate, describe and discuss the modes of transmission and measures for prevention and control of communicable and non-communicable diseases",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM72/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM72/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM72/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM72/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM72/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM72/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM73",
+      "title": "Enumerate, describe and discuss the sources of epidemiological data",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM73/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM73/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM73/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM73/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM73/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM73/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM74",
+      "title": "Define, calculate and interpret morbidity and mortality indicators based on given set of data",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM74/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM74/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM74/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM74/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM74/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM74/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM75",
+      "title": "Enumerate, define, describe and discuss epidemiological study designs",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM75/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM75/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM75/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM75/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM75/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM75/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM76",
+      "title": "Enumerate and evaluate the need of screening tests",
+      "summary": "Content will be updated soon.",
+      "theme": "epidemiology_surveillance",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM76/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM76/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM76/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM76/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM76/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM76/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM77",
+      "title": "Describe and demonstrate the steps in the Investigation of an epidemic of communicable disease and describe the principles of control measures",
+      "summary": "Content will be updated soon.",
+      "theme": "epidemiology_surveillance",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM77/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM77/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM77/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM77/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM77/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM77/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM78",
+      "title": "Describe the principles of association, causation and biases in epidemiological studies",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM78/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM78/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM78/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM78/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM78/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM78/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM79",
+      "title": "Describe and demonstrate the application of computers in epidemiology",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM79/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM79/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM79/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM79/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM79/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM79/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM81",
+      "title": "Describe and discuss the epidemiological and control measures including the use of essential laboratory tests at the primary care level for communicable diseases",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM81/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM81/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM81/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM81/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM81/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM81/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM82",
+      "title": "Describe and discuss the epidemiological and control measures including the use of essential laboratory tests at the primary care level for Non Communicable diseases (diabetes, Hypertension, Stroke, obesity and cancer etc.)",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM82/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM82/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM82/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM82/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM82/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM82/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM83",
+      "title": "Enumerate and describe disease specific National Health Programs including their prevention and treatment of a case",
+      "summary": "Content will be updated soon.",
+      "theme": "health_systems",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM83/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM83/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM83/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM83/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM83/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM83/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM84",
+      "title": "Describe the principles and enumerate the measures to control a disease epidemic",
+      "summary": "Content will be updated soon.",
+      "theme": "epidemiology_surveillance",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM84/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM84/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM84/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM84/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM84/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM84/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM85",
+      "title": "Describe and discuss the principles of planning, implementing and evaluating control measures for disease at community level bearing in mind the public health importance of the disease",
+      "summary": "Content will be updated soon.",
+      "theme": "health_systems",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM85/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM85/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM85/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM85/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM85/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM85/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM86",
+      "title": "Educate and train health workers in disease surveillance, control & treatment and health education",
+      "summary": "Content will be updated soon.",
+      "theme": "epidemiology_surveillance",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM86/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM86/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM86/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM86/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM86/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM86/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM87",
+      "title": "Describe the principles of management of information systems",
+      "summary": "Content will be updated soon.",
+      "theme": "health_systems",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM87/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM87/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM87/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM87/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM87/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM87/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM91",
+      "title": "Define and describe the principles of Demography, Demographic cycle, Vital statistics",
+      "summary": "Content will be updated soon.",
+      "theme": "public_health_foundations",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM91/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM91/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM91/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM91/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM91/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM91/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM92",
+      "title": "Define, calculate and interpret demographic indices including birth rate, death rate, fertility rates",
+      "summary": "Content will be updated soon.",
+      "theme": "public_health_foundations",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM92/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM92/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM92/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM92/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM92/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM92/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM93",
+      "title": "Enumerate and describe the causes of declining sex ratio and its social and health implications",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM93/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM93/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM93/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM93/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM93/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM93/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM94",
+      "title": "Enumerate and describe the causes and consequences of population explosion and population dynamics of India",
+      "summary": "Content will be updated soon.",
+      "theme": "public_health_foundations",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM94/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM94/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM94/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM94/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM94/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM94/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM95",
+      "title": "Describe the methods of population control",
+      "summary": "Content will be updated soon.",
+      "theme": "public_health_foundations",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM95/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM95/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM95/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM95/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM95/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM95/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM96",
+      "title": "Describe the National Population Policy",
+      "summary": "Content will be updated soon.",
+      "theme": "health_systems",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM96/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM96/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM96/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM96/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM96/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM96/dashboard/index.html"
+        }
+      ]
+    },
+    {
+      "code": "CM97",
+      "title": "Enumerate the sources of vital statistics including census, SRS, NFHS, NSSO etc",
+      "summary": "Content will be updated soon.",
+      "theme": "default",
+      "resources": [
+        {
+          "label": "Chapter",
+          "type": "chapters",
+          "url": "D:/Community Medicine CBME TLM/CM97/chapters/detailed_chapter.md"
+        },
+        {
+          "label": "Student Notes",
+          "type": "students",
+          "url": "D:/Community Medicine CBME TLM/CM97/students_notes/summary.md"
+        },
+        {
+          "label": "Teacher Guide",
+          "type": "teachers",
+          "url": "D:/Community Medicine CBME TLM/CM97/teachers_guide/guide.md"
+        },
+        {
+          "label": "Interactive",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM97/interactive_html/index.html"
+        },
+        {
+          "label": "Quiz",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM97/quiz/assment_quiz.js"
+        },
+        {
+          "label": "Dashboard",
+          "type": "multimedia",
+          "url": "D:/Community Medicine CBME TLM/CM97/dashboard/index.html"
+        }
+      ]
+    }
+  ]
+}

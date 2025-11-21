@@ -1,0 +1,33 @@
+name: Build dashboard
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate competency index
+        run: python pipelines/build_competency_index.py
+
+      - name: Embed JSON into dashboard
+        run: python pipelines/embed_competency_data.py
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: dashboard
+          path: |
+            competency_dashboard.html
+            competency_index.json
